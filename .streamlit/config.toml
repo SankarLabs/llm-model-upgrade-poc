@@ -1,0 +1,76 @@
+# LLM Evaluation Lab dark theme, adapted from the financial-dashboard and
+# bi-dashboard templates and retinted to match the Product Demo palette.
+
+[theme]
+base = "dark"
+primaryColor = "#5563DE"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#131A33"
+codeBackgroundColor = "#111831"
+textColor = "#E8EDFB"
+linkColor = "#9FB2FF"
+borderColor = "#26304F"
+codeTextColor = "#CBD5F0"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "0.6rem"
+linkUnderline = false
+
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["30px", "22px", "18px", "16px", "14px", "12px"]
+headingFontWeights = [750, 650, 600, 600, 500, 500]
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 700
+paddingTop = "1.5rem"
+paddingBottom = "3rem"
+
+greenColor = "#6FE29A"
+redColor = "#FF7A90"
+yellowColor = "#FFD27A"
+orangeColor = "#FFB86B"
+blueColor = "#7D8FF0"
+violetColor = "#B39DFF"
+grayColor = "#93A0C4"
+
+chartCategoricalColors = [
+    "#7D8FF0",
+    "#6FE29A",
+    "#FFB86B",
+    "#FF7A90",
+    "#5CC8E8",
+    "#C49BFF",
+    "#93A0C4",
+    "#FFD27A",
+]
+chartSequentialColors = [
+    "#171D3A",
+    "#1E2650",
+    "#283268",
+    "#323F82",
+    "#3E4D9C",
+    "#4B5CB6",
+    "#5C6ECC",
+    "#7385DD",
+    "#93A3EA",
+    "#B9C4F5",
+]
+
+dataframeBorderColor = "#26304F"
+dataframeHeaderBackgroundColor = "#111831"
+dataframeHeaderTextColor = "#C7D0EE"
+
+[theme.sidebar]
+backgroundColor = "#0E1428"
+secondaryBackgroundColor = "#161E3A"
+codeBackgroundColor = "#161E3A"
+textColor = "#E8EDFB"
+borderColor = "#26304F"
+primaryColor = "#5563DE"
+linkColor = "#9FB2FF"
+paddingTop = "1rem"

@@ -1,0 +1,8 @@
+# LLM Model Upgrade Compatibility POC dependencies
+anthropic>=0.40
+streamlit>=1.68
+pandas>=2.2
+python-dotenv>=1.0
+pytest>=8.0
+# Phase 2: optional observability (the app runs fine if this is absent/unconfigured)
+langfuse>=3.0

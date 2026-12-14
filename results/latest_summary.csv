@@ -1,0 +1,5 @@
+combination,model_role,model_id,prompt_type,runs,api_success_rate,first_response_success_rate,final_app_success_rate,refusal_rate,empty_rate,tool_use_rate,total_tool_calls,tool_success_rate,tool_execution_errors,avg_latency_s,avg_input_tokens,avg_output_tokens,reasoning_extraction_refusals
+A. Old model + Legacy prompt,old,claude-sonnet-4-6,legacy,20,1.0,0.0,1.0,0.0,0.0,1.0,20,1.0,0,5.5807,1649.35,348.3,0
+B. Old model + Modern prompt,old,claude-sonnet-4-6,modern,20,1.0,0.0,1.0,0.0,0.0,1.0,20,1.0,0,1.9928,1545.0,76.0,0
+C. New model + Legacy prompt,new,claude-sonnet-5-5,legacy,20,1.0,0.0,0.0,1.0,1.0,0.0,0,,0,2.1035,664.0,0.0,20
+D. New model + Modern prompt,new,claude-sonnet-5-5,modern,20,1.0,0.0,1.0,0.0,0.0,1.0,20,1.0,0,1.2884,1262.0,76.0,0

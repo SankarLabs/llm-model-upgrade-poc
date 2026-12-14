@@ -1,0 +1,52 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local AI-assistant tooling (symlinks into the virtual environment)
+.agents/
+.claude/
+.cursor/
+
+# Experiment outputs: publish only the reference 80-execution run.
+# New runs stay local unless explicitly added.
+results/*
+!results/.gitkeep
+!results/latest.jsonl
+!results/latest_summary.csv
+!results/experiment_20261213T160916Z.jsonl
+!results/summary_20261213T160916Z.csv
+
+# Logs, local databases and media
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
